@@ -30,7 +30,7 @@ const SITE_DATA = {
 
   // ----- Titres des sections (le texte affiché en haut de chaque bloc) -----
   sections: {
-    plongee: { eyebrow: "Plongée", title: "Plongeuse naturaliste", galleryTitle: "Photographies : quelques rencontres en méditerranée..." },
+    plongee: { eyebrow: "Plongée", title: "Plongeuse scientifique", galleryTitle: "Photographies : quelques rencontres en méditerranée..." },
     formation: { eyebrow: "Formation", title: "Parcours académique", terrainTitle: "Sciences participatives" },
     stages: { eyebrow: "Expérience", title: "Stages & expériences de terrain" },
     travaux: { eyebrow: "Réalisations", title: "Travaux réalisés et consultables" },
@@ -44,7 +44,7 @@ const SITE_DATA = {
   // ----- Profil / en-tête -----
   profile: {
     name: "Ambre Thery",
-    role: "Technicienne scientifique — Sciences de la mer",
+    role: "Technicienne et plongeuse scientifique — Sciences de la mer",
     tagline: "Écologie · Écotoxicologie · Microbiologie · Biologie Moléculaire · Surveillance · Suivi et restauration d'écosystèmes",
     availability: "Recherche de stage · 4 mois à partir du 26 avril 2027",
     photo: "assets/img/portrait.jpg",
@@ -65,12 +65,18 @@ const SITE_DATA = {
 
   // ----- Section Plongée -----
   plongee: {
-    intro: "Plongeuse autonome à 60m, formée aux protocoles de suivi des écosystèmes marins (FAST, Seascape, RESMED). 230 plongées en mer.",
+    intro: "Plongeuse professionnelle et naturaliste, formée aux protocoles de suivi des écosystèmes marins (FAST, Seascape, RESMED). 240 plongées en mer.",
     //stat: { value: "230", label: "plongées en mer" },
     // Certifications groupées par organisme. Pour ajouter une certif,
     // ajoute une ligne { name: "..." } dans le groupe qui convient
     // (ou { name: "...", status: "à venir" } si elle n'est pas encore obtenue).
     certifications: [
+      {
+        groupe: "Plongée professionnelle",
+        items: [
+          { name: "CAH classe 1B (aptitude 30m)" },
+        ],
+      },
       {
         groupe: "FFESSM / CMAS",
         logo: "assets/img/logos/ffessm.jpg",
@@ -90,12 +96,6 @@ const SITE_DATA = {
           { name: "Navigation" },
           { name: "Diver Stress & Rescue" },
           { name: "Nitrox" },
-        ],
-      },
-      {
-        groupe: "Plongée professionnelle",
-        items: [
-          { name: "Scaphandrier classe 1B", status: "à venir" },
         ],
       },
     ],
@@ -295,11 +295,11 @@ const SITE_DATA = {
   competences: [
     {
       categorie: "Mesures in situ",
-      items: ["Sonde multi-paramètres", "Bouteilles Niskin", "Sondeur", "Carottage", "Prélèvement en plongée", "Quadrats (faune et flore)"],
+      items: ["Sonde multi-paramètres", "Bouteilles Niskin", "Sondeur", "Carottage", "Prélèvement en plongée", "Quadrats (faune et flore)", "Mesures et prélèvements en plongée"],
     },
     {
       categorie: "Chimie & analyse",
-      items: ["Spectrophotométrie", "Chromatographie CCM et colonne", "Électrophorèse", "Analyse d'eau de mer (pH, salinité, nutriments, turbidité, O₂, chlorophylle)", "Granulométrie tamis et laser"],
+      items: ["Spectrophotométrie", "Spéctrométrie atomique", "Fluorimétrie", "Chromatographie CCM et colonne", "Électrophorèse", "Analyse d'eau (pH, salinité, nutriments, turbidité, O₂, chlorophylle)", "Granulométrie tamis et laser"],
     },
     {
       categorie: "Microbiologie",
