@@ -52,7 +52,7 @@ const SITE_DATA = {
     email: "ambre@thery.io",
     // Pas de téléphone affiché publiquement (décision volontaire) — seul
     // l'email est utilisé comme moyen de contact sur le site.
-    intro: "Étudiante en dernière année de Cadre Technique - Génie de l'Environement Marin au **CNAM Intechmer** (Cherbourg-en-Cotentin), je suis formée aux sciences de la mer, aux techniques de laboratoire, aux mesures et à l'observation in-situ et au traitement cartographique et statistique des données. Plongeuse naturaliste depuis mon plus jeune âge, amoureuse des écosystèmes et de la biodiversité marine, je souhaite contribuer à leur meilleure compréhension, à leur protection et à leur restauration.",
+    intro: "Étudiante en dernière année de Cadre Technique - Génie de l'Environement Marin au **CNAM Intechmer** (Cherbourg-en-Cotentin), je suis formée aux sciences de la mer, aux techniques de laboratoire, aux mesures et à l'observation in-situ et au traitement cartographique et statistique des données. Plongeuse professionnelle et naturaliste, amoureuse des écosystèmes et de la biodiversité marine, je souhaite contribuer à leur meilleure compréhension, à leur protection et à leur restauration.",
     // "verifyUrl" est facultatif : ajoute un lien "(check)" vers une page
     // de vérification de certificat, ouvert dans un nouvel onglet.
     languages: [
